@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="theme-color" content="#f9dce8">
+  <title>Happy Birthday Mithu ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+
+  <main class="app">
+    <!-- PASSCODE -->
+    <section class="screen active" id="lockScreen">
+      <div class="card lock-card">
+        <div class="badge">M</div>
+        <div class="art-frame">
+          <video class="art-video" autoplay muted loop playsinline>
+            <source src="duddu2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <h1>Enter the passcode, Mithu</h1>
+        <p class="sub-line">Yeh sirf tumhare liye banaya hai, meri jaan 🥰</p>
+        <div class="dots" id="dots" aria-label="Passcode">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="keypad">
+          <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+          <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+          <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+          <button class="empty" disabled></button><button data-key="0">0</button><button class="backspace" id="backspace">⌫</button>
+        </div>
+        <button class="primary-btn" id="unlock">UNLOCK</button>
+      </div>
+    </section>
+
+    <!-- WRONG -->
+    <section class="screen" id="wrongScreen">
+      <div class="card small-card">
+        <h2>Galat Passcode, Meri Shahzadi! 😅</h2>
+        <video class="wrong-video" autoplay muted loop playsinline>
+          <source src="duddu3.mp4" type="video/mp4">
+        </video>
+        <p class="hint-line">Dobara try karo na, mera kaka 😘</p>
+        <button class="primary-btn" id="tryAgain">TRY AGAIN</button>
+      </div>
+    </section>
+
+    <!-- SPECIAL -->
+    <section class="screen" id="specialScreen">
+      <div class="card">
+        <h2>Mithu, maine tumhare liye<br>kuch khaas banaya hai <span>❤️</span></h2>
+        <!-- <video class="cute-couple-video" autoplay muted loop playsinline>
+          <source src="duddu4.mp4" type="video/mp4">
+        </video> -->
+        <img class="mini-gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWcwbWF4cDR3MHY3bHphbzIydnVnZmFjMTc2NTJmb2R1bTh0OGU3ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sNFFScb9RPaYKainsp/giphy.gif" alt="cute hug" loading="lazy">
+        <p class="question">dekhna hai kya, mera bacha?</p>
+        <div class="actions">
+          <button class="yes-btn" id="specialYes">YES</button>
+          <button class="no-btn" id="specialNo">NO</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WISH -->
+    <section class="screen" id="wishScreen">
+      <div class="card wish-card">
+        <h2>MERI DUA TUMHARE LIYE, MITHU 🤲</h2>
+        <img class="cake-gif" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExczRtenB2c3pkN3hjaDl1YnVvNG11YnRmaGQwdGY4eTBkaHFveHpqcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dwI09ZWZ93gIt7uhQm/giphy.gif" alt="birthday cake" loading="lazy">
+        <div class="wish-box">
+          Ya Allah, hum dono ko hamesha saath<br>
+          rakhna, hamesha khush rakhna. 🌷<br>
+          Meri shahzadi ko har museebat se<br>
+          mehfooz rakhna aur uske dil ko sukoon<br>
+          aur khushiyon se bhar dena. 💗<br>
+          Mera bacha, mera kaka jitna pyaar<br>
+          tumse hai, yeh kabhi kam na ho. 🥰<br>
+          Tumhari har dua qabool ho, meri jaan,<br>
+          aur tumhari zindagi mohabbat, hansi<br>
+          aur barkaton se bhari rahe. Ameen 🤲
+        </div>
+        <button class="primary-btn" id="clickMe">CLICK ME</button>
+      </div>
+    </section>
+
+    <!-- WIFE -->
+    <section class="screen" id="wifeScreen">
+      <div class="card wife-card">
+        <h2>Mithu, promise tum hamesha<br>meri hi rahogi? 💍</h2>
+        <img class="couple-gif" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWcwbWF4cDR3MHY3bHphbzIydnVnZmFjMTc2NTJmb2R1bTh0OGU3ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/s6fnVyWTfM2nUKuMVY/giphy.gif" alt="couple love" loading="lazy">
+        <div class="actions">
+          <button class="yes-btn" id="wifeYes">YES</button>
+          <button class="no-btn" id="wifeNo">NO</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="screen" id="finalScreen">
+      <div class="card final-card">
+        <div class="sparkle">✨💗✨</div>
+        <h2>Happy Birthday, Meri Shahzadi! 🎂</h2>
+        <img class="party-gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczRtenB2c3pkN3hjaDl1YnVvNG11YnRmaGQwdGY4eTBkaHFveHpqcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VyB31XTqZNJhFRZNyl/giphy.gif" alt="birthday celebration" loading="lazy">
+        <p>I love you, Mithu! 💕</p>
+        <p class="dua-line">Allah tumhe hamesha khush rakhe, mera bacha 🤲</p>
+        <div class="hearts">💗 💕 💖 💘 💗</div>
+        <div class="actions final-actions">
+          <button class="primary-btn" id="memories">OUR MEMORIES</button>
+          <button class="primary-btn secondary-btn" id="replay">REPLAY</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="screen" id="memoriesScreen">
+      <div class="card memories-card">
+        <h2>Hamare Pyaare Lamhay, Mithu 💗</h2>
+        <div class="memory-grid">
+          <img class="memory-image" src="duddu5.jpeg" alt="A special memory">
+          <img class="memory-video" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWcwbWF4cDR3MHY3bHphbzIydnVnZmFjMTc2NTJmb2R1bTh0OGU3ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/no7LLgLFHBr09R2atx/giphy.gif" alt="cute kiss" loading="lazy">
+        </div>
+        <p class="memory-note">Har lamha tumhare saath, sabse pyara hai, meri jaan 💗</p>
+        <div class="actions">
+          <button class="primary-btn" id="memoryReplay">REPLAY</button>
+          <button class="no-btn" id="backToFinal">BACK</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
