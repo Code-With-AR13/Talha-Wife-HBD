@@ -1,4 +1,4 @@
-const PASSCODE = "252010";
+const PASSCODE = "151206";
 let entered = "";
 
 const screens = [...document.querySelectorAll(".screen")];
